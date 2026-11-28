@@ -1,5 +1,5 @@
 const TEMPLATES = [
-    { label: 'Poster Template', href: '/templates/InGARSS2026_Poster_Template_2.pptx' },
+    { label: 'Poster Template', href: '/assets/InGARSS2026_Poster_Template.pptx' },
     { label: 'Presentation Template', href: '/templates/InGARSS2026_PPT_Template.pptx' },
 ];
 
@@ -8,6 +8,7 @@ export default function TemplateDownloads() {
         <div className="bg-white border-[3px] border-black p-6 sm:p-8 shadow-[8px_8px_0_var(--terracotta)]">
             <h2 className="font-mono text-[var(--indigo)] text-xl sm:text-2xl font-extrabold mb-2">Download Templates</h2>
             <p className="text-sm sm:text-base text-gray-700 mb-5">Official InGARSS 2026 presentation and poster templates for authors.</p>
+
             <div className="flex flex-wrap gap-3">
                 {TEMPLATES.map((template) => (
                     <a
