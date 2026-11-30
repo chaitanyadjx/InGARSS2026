@@ -55,8 +55,8 @@
           "remark": "POS-0201P"
         },
         {
-          "time": "09:30 – 10:30",
-          "event": "Inaugural Function"
+          "time": "09:30 – 10:45",
+          "event": "Inaugural Session"
         },
         {
           "time": "10:30 – 11:00",
@@ -65,17 +65,12 @@
         {
           "time": "11:00 – 11:30",
           "event": "Keynote 1",
-          "remark": "Dr. Rajeev Jyoti, Director General, IN-SPACe"
+          "remark": "Dr. Rajiv Jyothi, IN-SPACe"
         },
         {
-          "time": "11:30 – 12:30",
+          "time": "11:30 – 13:00",
           "event": "Panel Discussion — Space Startups: Opportunities, Challenges and the Road Ahead",
-          "remark": "Mr. Sanjay Nekkanti · Dr. Ranendu Ghosh · Mr. Rakshit Bhatt · Dr. Jayakumar Venkatesan · Dr. Paul A. Rosen"
-        },
-        {
-          "time": "12:30 – 13:00",
-          "event": "Keynote 2",
-          "remark": "Dr. Anabella Ferral, CONICET, Argentina"
+          "remark": "Dhruva Space · GalaxEye · SatLeo Labs · Harpy Aerospace · Agnitha Space · Paul A. Rosen"
         },
         {
           "time": "13:00 – 13:45",
@@ -202,39 +197,40 @@
         },
         {
           "time": "09:45 – 10:15",
-          "event": "Keynote 6",
-          "remark": "Dr. Prakash Chauhan, Director, NRSC"
+          "event": "Keynote 5",
+          "remark": "Dr. Alejandro Frery, Victoria University of Wellington, New Zealand"
         },
         {
-          "time": "10:15 – 10:30",
+          "time": "10:15 – 10:45",
+          "event": "Keynote 6",
+          "remark": "Dr. Anabella Ferral, CONICET, Argentina"
+        },
+        {
+          "time": "10:45 – 11:00",
           "event": "Tea Break"
         },
         {
-          "time": "10:30 – 11:00",
-          "event": "Keynote 7",
+          "time": "11:00 – 11:30",
+          "event": "Industry Talk",
+          "remark": "Schneider · Tricad"
+        },
+        {
+          "time": "11:30 – 12:00",
+          "event": "Keynote 7 & IDEA Luncheon Event",
+          "remark": "Dr. Gerardo Di Martino, University of Naples Federico II, Italy · IDEA Luncheon Event (11:00 – 13:45)"
+        },
+        {
+          "time": "12:00 – 12:30",
+          "event": "Keynote 8",
           "remark": "Dr. Avik Bhattacharya, IIT Bombay"
         },
         {
-          "time": "11:00 – 11:15",
-          "event": "Industry Talk"
-        },
-        {
-          "time": "11:15 – 11:45",
-          "event": "Keynote 8",
+          "time": "12:30 – 13:00",
+          "event": "Keynote 9",
           "remark": "Dr. Ryo Natsuaki, University of Tokyo, Japan"
         },
         {
-          "time": "11:45 – 12:15",
-          "event": "Keynote 9",
-          "remark": "Dr. Gerardo Di Martino, University of Naples Federico II, Italy"
-        },
-        {
-          "time": "12:15 – 12:45",
-          "event": "Keynote 10",
-          "remark": "Dr. Francescopaolo Sica, University of the Bundeswehr Munich, Germany"
-        },
-        {
-          "time": "12:45 – 13:45",
+          "time": "13:00 – 13:45",
           "event": "Lunch"
         },
         {
