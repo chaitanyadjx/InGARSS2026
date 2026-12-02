@@ -65,18 +65,6 @@ export default function ProgramPage() {
 
             <section className="px-4 sm:px-6 md:px-[8%] py-12 md:py-16">
                 <div className="max-w-5xl mx-auto">
-                    <div className="mb-8 bg-white border-[3px] border-black shadow-[6px_6px_0_black] px-5 py-4 flex flex-wrap items-center justify-between gap-3">
-                        <span className="font-mono text-xs sm:text-sm font-bold uppercase tracking-wider text-indigo">
-                            InGARSS 2026 Program Schedule
-                        </span>
-                        <a
-                            href="/assets/INGARSS-2026-PROGRAM-BOOK-02-12-2026.pdf"
-                            download="INGARSS - 2026 PROGRAM BOOK 02-12-2026.pdf"
-                            className="inline-flex items-center gap-2 font-mono font-bold text-xs sm:text-sm bg-gold text-black px-5 py-2.5 border-2 border-black shadow-[4px_4px_0_black] hover:-translate-y-0.5 hover:shadow-[6px_6px_0_black] transition-all"
-                        >
-                            Download Program Schedule (PDF) ↓
-                        </a>
-                    </div>
                     <p className="text-lg md:text-xl text-gray-700 max-w-3xl leading-relaxed">
                         {programData.subtitle}
                     </p>
