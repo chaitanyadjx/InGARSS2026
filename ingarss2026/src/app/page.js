@@ -6,6 +6,15 @@ import AnnouncementRibbon from '@/components/AnnouncementRibbon';
 import Link from 'next/link';
 import homeData from '@/data/home.json';
 
+const galleryUrl = 'https://drive.google.com/drive/folders/1VLQGz4Q5L_nVUjjXmBs9RGMO-g7kEKM8';
+
+const galleryDays = [
+    { label: 'Day 1', date: 'December 1, 2026', href: 'https://drive.google.com/drive/folders/1Wm96j-NVAOhbJejb_XSe_ntwz8pfD2g3' },
+    { label: 'Day 2', date: 'December 2, 2026', href: 'https://drive.google.com/drive/folders/1HlO8R3nriTumqhrXXYaNXJEoixyU3TMm' },
+    { label: 'Day 3', date: 'December 3, 2026', href: 'https://drive.google.com/drive/folders/1xwMWmLxyTTrykqptV1aUzMRUl6W-sZCS' },
+    { label: 'Day 4', date: 'December 4, 2026', href: 'https://drive.google.com/drive/folders/1MP5SPUkS5c2FZqKeuV5_q4U3A5slj1ua' },
+];
+
 export default function Home() {
     return (
         <>
@@ -42,6 +51,33 @@ export default function Home() {
                     <h2 className="text-4xl sm:text-5xl lg:text-5xl xl:text-6xl font-bold leading-tight my-4">{homeData.sections.venue.location}</h2>
                     <p className="text-base md:text-lg leading-relaxed mb-6 text-justify hyphens-auto break-words">{homeData.sections.venue.description}</p>
                     <Link href={homeData.sections.venue.detailsLink} target="_blank" rel="noopener noreferrer" className="font-bold text-xs border-b-[3px] border-terracotta w-fit pb-1 hover:text-terracotta transition-colors">Explore Venue Details →</Link>
+                </div>
+            </section>
+
+            {/* INGARSS 2026 GLIMPSES - PHOTO GALLERY */}
+            <section id="glimpses" className="bg-bone border-b-[3px] border-black">
+                <div className="p-8 md:p-16 lg:p-20 max-w-6xl mx-auto">
+                    <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-8 md:mb-12">
+                        <div>
+                            <span className="font-mono font-bold text-terracotta text-sm">PHOTO GALLERY</span>
+                            <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-black mt-2 mb-3">InGARSS 2026 Glimpses</h2>
+                            <p className="text-black/70 text-base md:text-lg leading-relaxed max-w-2xl">
+                                Relive the moments from December 1-4, 2026 at The Park, Hyderabad. Browse the day-wise photo albums on Google Drive.
+                            </p>
+                        </div>
+                        <a href={galleryUrl} target="_blank" rel="noopener noreferrer" className="w-fit font-mono font-bold text-xs sm:text-sm bg-black text-white px-6 py-4 border-[3px] border-black shadow-[5px_5px_0_var(--terracotta)] hover:translate-x-[3px] hover:translate-y-[3px] hover:shadow-none transition-all whitespace-nowrap">
+                            VIEW FULL GALLERY →
+                        </a>
+                    </div>
+                    <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
+                        {galleryDays.map((day) => (
+                            <a key={day.label} href={day.href} target="_blank" rel="noopener noreferrer" className="bg-white border-[3px] border-black shadow-[6px_6px_0_black] hover:shadow-[10px_10px_0_var(--terracotta)] hover:-translate-x-1 hover:-translate-y-1 transition-all duration-300 p-5 md:p-6 flex flex-col items-start">
+                                <span className="font-mono font-black text-2xl md:text-3xl text-indigo">{day.label}</span>
+                                <span className="font-mono text-xs text-gray-500 mt-1">{day.date}</span>
+                                <span className="font-mono font-bold text-xs text-terracotta mt-4">VIEW ALBUM →</span>
+                            </a>
+                        ))}
+                    </div>
                 </div>
             </section>
 
