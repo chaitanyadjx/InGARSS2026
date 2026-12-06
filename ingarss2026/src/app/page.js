@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import HeroSlider from '@/components/HeroSlider';
-import AnnouncementRibbon from '@/components/AnnouncementRibbon';
+import GlimpsesPopup from '@/components/GlimpsesPopup';
 import Link from 'next/link';
 import homeData from '@/data/home.json';
 
@@ -18,8 +18,15 @@ const galleryDays = [
 export default function Home() {
     return (
         <>
-            <AnnouncementRibbon />
             <HeroSlider />
+
+            {/* GLIMPSES GUIDE STRIP */}
+            <a href="#glimpses" className="block bg-[var(--indigo)] text-white border-b-[3px] border-black group">
+                <div className="max-w-6xl mx-auto px-5 md:px-8 py-3.5 md:py-4 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 font-mono font-bold text-[11px] sm:text-sm tracking-wide text-center">
+                    <span>📷 INGARSS 2026 GLIMPSES ARE LIVE — RELIVE THE MOMENTS</span>
+                    <span className="text-[var(--gold)] group-hover:translate-x-1 transition-transform whitespace-nowrap">VIEW PHOTOS →</span>
+                </div>
+            </a>
 
             {/* Purpose Section */}
             <section id="about" className="grid md:grid-cols-2 bg-white border-b-[3px] border-black">
@@ -217,6 +224,7 @@ export default function Home() {
                 </div>
 
             </section>
+            <GlimpsesPopup />
         </>
     );
 }
